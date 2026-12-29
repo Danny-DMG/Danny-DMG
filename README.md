@@ -2,6 +2,16 @@
 
 ## [Cybersecurity & IT Infrastructure Professional](https://www.linkedin.com/in/Danny-DMG)
 
+## 🛡️ Cybersecurity Projects
+
+- **[Threat Intelligence & Phishing Detection Lab](https://github.com/Danny-DMG/threat-intelligence-phishing-lab)**
+  - Phishing detection, threat intelligence enrichment, custom Wazuh detection rules, and incident investigation.
+
+- **[Wazuh SOC Home Lab](https://github.com/Danny-DMG/wazuh-soc-homelab)**
+  - SIEM deployment, endpoint monitoring, security event detection, and alert investigation using Ubuntu and Windows 11.
+
+- **[Splunk SIEM & Web Traffic Analysis Lab](https://github.com/Danny-DMG/splunk-apache-dashboard-lab)**
+  - Apache access log analysis, SPL queries, security analytics, and interactive dashboard development.
 <!--
 **Danny-DMG/Danny-DMG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
