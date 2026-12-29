@@ -21,6 +21,11 @@
 - [Google Cybersecurity Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/R3YJSXAYPUN5)
 - [IBM Python for Data Science, AI, and Development](https://www.coursera.org/account/accomplishments/certificate/F88NJPH7U3LQ)
 - Microsoft SC-200: Security Operations Analyst (In Progress)
+
+## 🎓 Education
+
+- **Bachelor of Science in Computer Programming & Information Systems**
+  - SUNY Farmingdale
 <!--
 **Danny-DMG/Danny-DMG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
