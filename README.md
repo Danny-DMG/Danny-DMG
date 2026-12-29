@@ -1,4 +1,6 @@
-## Hi there 👋
+![Danny Gray — Cybersecurity, Threat Detection, and Incident Response](./emerald-banner.png)
+
+## [Cybersecurity & IT Infrastructure Professional](https://www.linkedin.com/in/Danny-DMG)
 
 <!--
 **Danny-DMG/Danny-DMG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
